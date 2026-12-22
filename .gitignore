@@ -1,0 +1,7 @@
+*.xlsx
+*.csv
+*.macro
+*.mdr
+slips/
+photos/
+.DS_Store
